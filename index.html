@@ -1,0 +1,88 @@
+<!-- This is a comment. -->
+<!-- Comment in the context of programming are lines that will be ignored or not be executed by our program. Usually it is used to add comments that explains the algorithm or logic of the code added. -->
+<!-- And in this workshop, comments will be used as your note taking tool. -->
+
+<!-- !DOCTYPE html - Informs our browser that the document type of this file is html.  -->
+<!DOCTYPE html>
+
+<!-- html - Tells that the code wrapped inside are written in HTML -->
+<html>
+	
+	<!-- head tag - Contains elements that can't be seen on the web page and contains the configuration or information about our website. -->
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<!-- title - Used to set the name of the webpage. -->
+		<title>RG | Web Developer Portfolio</title>
+
+		<!-- Google Font Links -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+		<!-- Bootstrap link -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+		<!-- Linking external CSS: -->
+		<link rel="stylesheet" type="text/css" href="./index.css">
+	</head>
+	
+	<!-- body tag - Contains the elements or components that will be visible in our webpage -->
+	<body>
+
+		<!-- div element - Used to create a container in our webpage. It is also used to group elements. -->
+		<!-- class - An example of attribute. Class attribute is used to identify our element. -->
+			<!-- Attributes are additional properties that we add to our elements. -->
+		<div class="container-fluid">
+
+			<!-- Section - Same with div. Difference is in name. -->
+			<section id="landing" class="text-center mt-5">
+				<!-- Heading/header element -->
+				<!-- h1 - Used to create header elements. -->
+				<!-- We have 6 types of headers -> subheaders -->
+				<h1>Full Stack Web Developer</h1>
+				
+				<!-- Adding image -->
+					<!-- img - Comes with an attribute: src -->
+						<!-- src attribute - "source". This is where we define the URL of the image that wll be shown with the img tag. -->
+						<!-- ./ - that on the same folder. -->
+				<img src="./images/RG.jpg" id="profile" class="img-fluid mt-3">
+
+				<!-- Paragraph elements: -->
+				<p class="text-center mt-3">Hi! My name is <strong>RG</strong> and I love building things from scratch.</p>
+
+				<!-- This is a hyperlink. -->
+					<!-- Anchors will allow us to add a link that will redirect us to another page of our website or another website. -->
+					<!-- href attribute - hypertext reference. This defines the destination we will be redirecting. -->
+				<a href="mailto:rgtesa@gmail.com" class="btn btn-success btn-lg mt-1"><strong>Let's work together!</strong></a>
+
+			</section>
+		</div>
+
+		<!-- Footer element - Used to contain our footers. -->
+		<footer class="fixed-bottom">
+			<!-- target ="_blank", used to open a new tab when hyperlink is clicked -->
+			
+			<a href="https://zuitt.co/?referral=2402-org-ali" target="_blank">
+				<i class="fa-solid fa-globe"></i>
+			</a>
+
+			<a href="https://www.facebook.com/zuitttechcareer" target="_blank">
+				<i class="fa-brands fa-facebook"></i>
+			</a>
+
+			<a href="https://www.instagram.com/zuitt_co/" target="_blank">
+				<i class="fa-brands fa-instagram"></i>
+			</a>
+		</footer>
+
+	<!-- FontAwesome -->
+	<script src="https://kit.fontawesome.com/1013b3eefc.js" crossorigin="anonymous"></script>
+
+	<!-- Bootstrap script -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+	</body>
+</html>
